@@ -17,6 +17,11 @@ This repo is not just a reading list; it is a study system that helps you learn,
 
 Primary references from this study track:
 - MLC book: https://book.mlc.ai/
+- MLIR
+  - https://www.youtube.com/watch?v=Uno_XhtkT5E&t=1s
+  - https://www.youtube.com/watch?v=l0O4Vbc3l5c&t=1630s
+  - https://www.youtube.com/watch?v=dae1cvzAoIM&t=654s
+  - https://www.youtube.com/watch?v=erQu0vkZdns
 - TVM documentation: https://tvm.d2l.ai/index.html
 - APXML courses:
   - https://apxml.com/courses/intro-ml-compiler-optimization

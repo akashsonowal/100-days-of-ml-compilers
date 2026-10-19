@@ -636,6 +636,10 @@ Use the files in the logs directory as your working notebook:
 - Halide paper
 - nvFuser, NNC, GRACE, StreamAlloc, PolyBlocks, Nova
 
+Codebases:
+- Triton
+- IREE
+
 This repo is intentionally structured for revision: quick to scan, focused on the highest-yield ideas, and easy to revisit in a compressed study window.
 
 

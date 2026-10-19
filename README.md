@@ -24,6 +24,7 @@ Primary references from this study track:
   - https://apxml.com/courses/compiler-runtime-optimization-ml
 - PyTorch compiler docs: https://docs.pytorch.org/assets/pytorch2-2.pdf
 - XLA: https://openxla.org/
+- XLA Crash Course: https://www.youtube.com/watch?v=3a8u6XeA9yo
 - MLIR ecosystem and compilers: IREE, Triton, PolyBlocks, Nova
 - Halide paper: https://people.csail.mit.edu/jrk/halide-pldi13.pdf
 - TVM paper: https://arxiv.org/pdf/1802.04799

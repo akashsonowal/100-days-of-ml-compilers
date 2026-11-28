@@ -27,10 +27,8 @@ IR's exist so that framework don't have to think to directly think about hardwar
 
 codegen is the final step to convert machine code from IR. LLVM is one such tool.
 
-<<<<<<< HEAD
 # Halide
 https://people.csail.mit.edu/jrk/halide-pldi13.pdf
-=======
 Traditional AI compilers, targetted covering different models and simple runtime, fall short on delivering the performance; While direct kernel programming requires too much effort.
 Template-based languages are the middle ground: Users write templates for an operator kernel to give hints and the rest are dealt with their compiler.
 CUTLASS and Triton are the popular choices.
@@ -717,4 +715,3 @@ This repo is intentionally structured for revision: quick to scan, focused on th
 
 
 
->>>>>>> da522cb948b49a082c0fb36ea01a2629e75198dc

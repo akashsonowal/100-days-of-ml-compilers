@@ -1,3 +1,68 @@
+## AI compilers
+
+# Pre-LLM era
+
+- graph optimisers
+- operator libraries or compiler
+
+## Graph optimizers
+- operator fusion
+- redundancy elimination
+
+Each tensor operator in the graph is implemented as an accelerator kernel, e.g., CUDA kernels.
+Operator libraries: programming kernels manually for peak performance
+Operator compilers: automatically generating kernels for wide coverage with moderate performance
+
+TVM and XLA were the popular end-to-end compiler frameworks.
+
+# LLM era
+- LLM runtime
+- template compilers
+
+For LLMs, AI compilers should maximize the performance of matmul/attention under runtime strategies.
+DNN architectures have converged into Transformers, of which the core workloads are dense matmul and attention.
+LLMs inferences are not merely a single forward pass; rather multi-step decoding, which induced runtimes optimizations such as KV caching and iterative batching.
+
+Traditional AI compilers, targetted covering different models and simple runtime, fall short on delivering the performance; While direct kernel programming requires too much effort.
+Template-based languages are the middle ground: Users write templates for an operator kernel to give hints and the rest are dealt with their compiler.
+CUTLASS and Triton are the popular choices.
+FlashInfer and FlexAttention even provide templates specifically for attention.
+
+Graph compilers + Operator libraries
+NVIDIA TensorRT + cuDNN
+Core logics are closed-sourced.
+Intel OpenVino + oneDNN
+Graph + Operator compilers
+TVM
+XLA
+TorchInductor
+TorchInductor feels like a "modern" version of traditional AI compilers, in the sense that it fits into the PyTorch ecosystem and utilizes Triton as the part of operator compilation.
+For example, vLLMs use TorchInductor to compile non-attention part of the LLMs.
+LLM runtimes
+vLLM
+SGLang
+NVIDIA TensorRT-LLM
+Template compilers
+NVIDIA CUTLASS
+Triton
+Gluon
+Gluon is being developed within the Triton ecosystem to expose more controls to new hardware features.
+Helion
+Helion provides the middle ground between TorchInductor and Triton, providing a higher-level template programming.
+TileLang is an another template-based language built on top of the TVM ecoysystem.
+Attention template compilers
+FlashInfer
+FlexAttention
+FlashLight
+
+
+
+
+
+
+
+
+
 # 100 Days of ML Compilers
 
 This repository is a practical, reusable roadmap for learning ML compilers from the ground up. It is designed for learners who want a structured path through the most important systems, concepts, and papers used in modern machine learning compilation.

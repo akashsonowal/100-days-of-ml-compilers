@@ -23,6 +23,14 @@ For LLMs, AI compilers should maximize the performance of matmul/attention under
 DNN architectures have converged into Transformers, of which the core workloads are dense matmul and attention.
 LLMs inferences are not merely a single forward pass; rather multi-step decoding, which induced runtimes optimizations such as KV caching and iterative batching.
 
+IR's exist so that framework don't have to think to directly think about hardware and hardware vendors don't have to think about framework.
+
+codegen is the final step to convert machine code from IR. LLVM is one such tool.
+
+<<<<<<< HEAD
+# Halide
+https://people.csail.mit.edu/jrk/halide-pldi13.pdf
+=======
 Traditional AI compilers, targetted covering different models and simple runtime, fall short on delivering the performance; While direct kernel programming requires too much effort.
 Template-based languages are the middle ground: Users write templates for an operator kernel to give hints and the rest are dealt with their compiler.
 CUTLASS and Triton are the popular choices.
@@ -708,3 +716,5 @@ Codebases:
 This repo is intentionally structured for revision: quick to scan, focused on the highest-yield ideas, and easy to revisit in a compressed study window.
 
 
+
+>>>>>>> da522cb948b49a082c0fb36ea01a2629e75198dc

@@ -1,5 +1,7 @@
 ## AI compilers
 
+TODO: Make a vLLM plugin with the custom compiler
+
 # Pre-LLM era
 
 - graph optimisers

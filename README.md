@@ -1,6 +1,6 @@
 ## AI compilers
 
-TODO: Make a vLLM plugin with the custom compiler
+TODO: Make a vLLM plugin with the custom compiler generated kernels
 
 # Pre-LLM era
 

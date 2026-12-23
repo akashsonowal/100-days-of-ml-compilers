@@ -21,7 +21,7 @@ Steps:
   - https://apxml.com/courses/compiler-optimizations-machine-learning
   - https://apxml.com/courses/compiler-runtime-optimization-ml
 
-Complete above before I go home
+Complete above before I go home and complete below for 4 weeks
 - At home learn C++ / CUDA / Triton - make it strong
 - Learn kernel engineering & Implement kernels
 - Handson MLIR based compiler project

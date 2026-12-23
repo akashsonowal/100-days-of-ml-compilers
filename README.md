@@ -7,16 +7,18 @@ Steps:
   - https://vlasenkoalexey.github.io/2026/12/compiler-concepts-2-how-lowering-works/
   - https://vlasenkoalexey.github.io/2026/12/compiler-concepts-3-lowerings-you-can-trust/
   - https://vlasenkoalexey.github.io/2026/12/compiler-concepts-4-who-decides-whats-fast/
-2. MLIR
+2. AI Compilers Intro:
+  - https://docs.google.com/presentation/d/1RZdV3Z-Q1NEbpU1-qk9C97yE1QvwNLJ9Gc7JLaFLZCw/edit?slide=id.p#slide=id.p
+3. MLIR
   - https://www.youtube.com/watch?v=Uno_XhtkT5E&t=1s
   - https://www.youtube.com/watch?v=l0O4Vbc3l5c&t=1630s
   - https://www.youtube.com/watch?v=dae1cvzAoIM&t=654s
   - https://www.youtube.com/watch?v=erQu0vkZdns
-3. XLA
+4. XLA
   - XLA Crash Course: https://www.youtube.com/watch?v=3a8u6XeA9yo
-4. TVM
+5. TVM
   - https://book.mlc.ai/
-5. Compiler courses:
+6. Compiler courses:
   - https://apxml.com/courses/intro-ml-compiler-optimization
   - https://apxml.com/courses/compiler-optimizations-machine-learning
   - https://apxml.com/courses/compiler-runtime-optimization-ml

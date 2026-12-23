@@ -24,9 +24,15 @@ Steps:
   - https://apxml.com/courses/compiler-runtime-optimization-ml
 
 Complete above before I go home and complete below for 4 weeks
-- At home learn C++ / CUDA / Triton - make it strong
+- At home learn C++ / CUDA - make it strong
 - Learn kernel engineering & Implement kernels
-- Handson MLIR based compiler project
+- Handson MLIR based compiler project: https://github.com/DavidGinten/ML-compiler-exercise/tree/main
+- Learn Triton
+  - https://github.com/srush/Triton-Puzzles
+  - https://triton-lang.org/main/getting-started/tutorials/index.html
+- TorchInductor
+  - https://github.com/meta-pytorch/workshops/tree/master/ASPLOS_2024
+  - https://docs.google.com/document/d/1zY9Nlmh5jT39Q92aDYf3dHOAXh2xCMdeS6pnbX0Dqpw/edit?usp=drivesdk
 
 TODO: Make a vLLM plugin with the custom compiler generated kernels
 

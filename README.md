@@ -22,7 +22,8 @@ Steps:
   - https://apxml.com/courses/compiler-runtime-optimization-ml
 
 Complete above before I go home
-- At home learn C++ / CUDA / Triton - kernel engineering
+- At home learn C++ / CUDA / Triton - make it strong
+- Learn kernel engineering & Implement kernels
 - Handson MLIR based compiler project
 
 TODO: Make a vLLM plugin with the custom compiler generated kernels

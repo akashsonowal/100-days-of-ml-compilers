@@ -1,5 +1,26 @@
 ## AI compilers
 
+Steps:
+
+1. Compiler Concepts for ML Engineers
+  - https://vlasenkoalexey.github.io/2026/12/compiler-concepts-1-llvm-who-chose-eight/#answer-two-in-xla-the-framework-tells-llvm
+  - https://vlasenkoalexey.github.io/2026/12/compiler-concepts-2-how-lowering-works/
+  - https://vlasenkoalexey.github.io/2026/12/compiler-concepts-3-lowerings-you-can-trust/
+  - https://vlasenkoalexey.github.io/2026/12/compiler-concepts-4-who-decides-whats-fast/
+2. MLIR
+  - https://www.youtube.com/watch?v=Uno_XhtkT5E&t=1s
+  - https://www.youtube.com/watch?v=l0O4Vbc3l5c&t=1630s
+  - https://www.youtube.com/watch?v=dae1cvzAoIM&t=654s
+  - https://www.youtube.com/watch?v=erQu0vkZdns
+3. XLA
+  - XLA Crash Course: https://www.youtube.com/watch?v=3a8u6XeA9yo
+4. TVM
+  - https://book.mlc.ai/
+5. Compiler courses:
+  - https://apxml.com/courses/intro-ml-compiler-optimization
+  - https://apxml.com/courses/compiler-optimizations-machine-learning
+  - https://apxml.com/courses/compiler-runtime-optimization-ml
+
 TODO: Make a vLLM plugin with the custom compiler generated kernels
 
 # Pre-LLM era

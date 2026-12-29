@@ -1,4 +1,15 @@
 ## AI compilers
+<img width="881" height="645" alt="image" src="https://github.com/user-attachments/assets/cfb2c661-e2b8-486d-988b-afda9312b847" />
+
+<img width="881" height="645" alt="image" src="https://github.com/user-attachments/assets/0a0f2dc4-565c-4128-a897-b1f287dca173" />
+
+<img width="881" height="645" alt="image" src="https://github.com/user-attachments/assets/3b5d9660-9ec4-4cbc-afe4-441d77ca189a" />
+
+<img width="881" height="645" alt="image" src="https://github.com/user-attachments/assets/677fd18e-751d-4d0d-8e6f-84f9e530ae1c" />
+
+<img width="881" height="645" alt="image" src="https://github.com/user-attachments/assets/ea987f2f-12b1-4147-ac69-d9528813d05d" />
+
+<img width="881" height="645" alt="image" src="https://github.com/user-attachments/assets/37d47a12-8d10-4d16-9eba-1aa7a56ccc24" />
 
 <img width="731" height="282" alt="image" src="https://github.com/user-attachments/assets/77153705-fa33-42ec-978c-1f66ee0516c2" />
 

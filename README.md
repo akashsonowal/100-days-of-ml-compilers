@@ -4,7 +4,8 @@
 
 <img width="1299" height="884" alt="image" src="https://github.com/user-attachments/assets/d56a475f-1e2c-4182-a2eb-27d56b63ba5c" />
 
-![Uploading image.png…]()
+<img width="881" height="548" alt="image" src="https://github.com/user-attachments/assets/ca8d4162-1714-40d2-baff-e80012d8d551" />
+
 
 Steps:
 

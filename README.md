@@ -1,4 +1,7 @@
 ## AI compilers
+
+<img width="731" height="282" alt="image" src="https://github.com/user-attachments/assets/77153705-fa33-42ec-978c-1f66ee0516c2" />
+
 <img width="1299" height="884" alt="image" src="https://github.com/user-attachments/assets/d56a475f-1e2c-4182-a2eb-27d56b63ba5c" />
 
 ![Uploading image.png…]()

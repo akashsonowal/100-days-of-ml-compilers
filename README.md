@@ -1,4 +1,6 @@
 ## AI compilers
+<img width="1299" height="884" alt="image" src="https://github.com/user-attachments/assets/d56a475f-1e2c-4182-a2eb-27d56b63ba5c" />
+
 ![Uploading image.png…]()
 
 Steps:

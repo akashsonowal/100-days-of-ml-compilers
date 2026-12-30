@@ -36,21 +36,21 @@ Steps:
   - XLA Crash Course: https://www.youtube.com/watch?v=3a8u6XeA9yo
 5. TVM
   - https://book.mlc.ai/
-6. Compiler courses:
+6. TorchInductor
+  - https://github.com/meta-pytorch/workshops/tree/master/ASPLOS_2024
+  - https://docs.google.com/document/d/1zY9Nlmh5jT39Q92aDYf3dHOAXh2xCMdeS6pnbX0Dqpw/edit?usp=drivesdk
+7. Compiler courses:
   - https://apxml.com/courses/intro-ml-compiler-optimization
   - https://apxml.com/courses/compiler-optimizations-machine-learning
   - https://apxml.com/courses/compiler-runtime-optimization-ml
+8. Handson MLIR based compiler project: https://github.com/DavidGinten/ML-compiler-exercise/tree/main
 
 Complete above before I go home and complete below for 4 weeks
 - At home learn C++ / CUDA - make it strong
 - Learn kernel engineering & Implement kernels
-- Handson MLIR based compiler project: https://github.com/DavidGinten/ML-compiler-exercise/tree/main
 - Learn Triton
   - https://github.com/srush/Triton-Puzzles
   - https://triton-lang.org/main/getting-started/tutorials/index.html
-- TorchInductor
-  - https://github.com/meta-pytorch/workshops/tree/master/ASPLOS_2024
-  - https://docs.google.com/document/d/1zY9Nlmh5jT39Q92aDYf3dHOAXh2xCMdeS6pnbX0Dqpw/edit?usp=drivesdk
 
 TODO: Make a vLLM plugin with the custom compiler generated kernels
 

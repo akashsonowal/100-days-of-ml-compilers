@@ -49,7 +49,7 @@ Steps:
 Complete above by Feb vacaction
 -----------------
 After Feb vacation:
-- At home learn CUDA - make it strong
+- learn CUDA - make it strong
 - Learn kernel engineering & Implement kernels
 - Learn Triton
   - https://github.com/srush/Triton-Puzzles

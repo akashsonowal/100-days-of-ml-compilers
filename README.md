@@ -44,9 +44,12 @@ Steps:
   - https://apxml.com/courses/compiler-optimizations-machine-learning
   - https://apxml.com/courses/compiler-runtime-optimization-ml
 8. Handson MLIR based compiler project: https://github.com/DavidGinten/ML-compiler-exercise/tree/main
+9. Learn Advanced C++
 
-Complete above before I go home and complete below for 4 weeks
-- At home learn C++ / CUDA - make it strong
+Complete above by Feb vacaction
+-----------------
+After Feb vacation:
+- At home learn CUDA - make it strong
 - Learn kernel engineering & Implement kernels
 - Learn Triton
   - https://github.com/srush/Triton-Puzzles
